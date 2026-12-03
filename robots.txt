@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://wrj913.github.io/wagewon-blog/sitemap.xml
