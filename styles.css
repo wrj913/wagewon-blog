@@ -1,0 +1,251 @@
+:root {
+  --paper: #ECEDE7;
+  --panel: #F4F4EE;
+  --ink: #1B1B16;
+  --sub: #63665B;
+  --hair: #C6C7BC;
+  --green: #0E6B4F;
+  --green-soft: rgba(14, 107, 79, 0.08);
+  --max: 760px;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "Noto Sans KR", "Apple SD Gothic Neo", -apple-system, sans-serif;
+  font-size: 17px;
+  line-height: 1.75;
+  -webkit-font-smoothing: antialiased;
+  word-break: normal;
+  overflow-wrap: break-word;
+  overflow-x: hidden;
+}
+::selection { background: var(--green); color: var(--paper); }
+a { color: var(--green); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+img { max-width: 100%; height: auto; }
+
+.wrap { width: 100%; max-width: var(--max); margin: 0 auto; padding: 28px 22px 64px; }
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--ink);
+}
+.brand {
+  font: 600 11px "SF Mono", "IBM Plex Mono", monospace;
+  letter-spacing: 0.18em;
+  color: var(--ink);
+  text-decoration: none;
+}
+.brand span { color: var(--green); }
+.nav { display: flex; gap: 16px; flex-wrap: wrap; }
+.nav a {
+  font-size: 12px;
+  color: var(--sub);
+  text-decoration: none;
+}
+.nav a:hover { color: var(--green); }
+
+.kicker {
+  margin: 34px 0 12px;
+  font: 600 11px "SF Mono", "IBM Plex Mono", monospace;
+  letter-spacing: 0.16em;
+  color: var(--sub);
+}
+h1 {
+  margin: 0 0 16px;
+  font-size: 44px;
+  line-height: 1.16;
+  letter-spacing: -1.8px;
+  font-weight: 900;
+  word-break: keep-all;
+}
+h1 em { font-style: normal; color: var(--green); }
+h2 {
+  margin: 44px 0 14px;
+  font-size: 24px;
+  line-height: 1.35;
+  letter-spacing: -0.6px;
+  font-weight: 800;
+}
+h3 { margin: 28px 0 10px; font-size: 18px; font-weight: 700; }
+p { margin: 0 0 16px; }
+.lede { font-size: 19px; line-height: 1.7; color: var(--sub); margin-bottom: 26px; }
+.meta { font-size: 12px; color: var(--sub); margin-bottom: 28px; }
+.small { font-size: 13px; color: var(--sub); }
+.mono { font-family: "SF Mono", "IBM Plex Mono", monospace; }
+
+.hero {
+  padding: 26px 0 12px;
+}
+.hero-number {
+  font: 600 72px/1.05 "SF Mono", "IBM Plex Mono", monospace;
+  letter-spacing: -3px;
+  margin: 14px 0 8px;
+}
+.hero-number small { font-family: "Noto Sans KR", sans-serif; font-size: 20px; font-weight: 500; color: var(--sub); letter-spacing: 0; }
+.hero-actions { display: flex; gap: 10px; flex-wrap: wrap; margin: 22px 0 30px; }
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  padding: 0 20px;
+  background: var(--green);
+  color: var(--paper);
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  border: 1px solid var(--green);
+}
+.btn:hover { background: #0a5840; }
+.btn.ghost {
+  background: transparent;
+  color: var(--ink);
+  border-color: var(--ink);
+}
+.btn.ghost:hover { background: var(--panel); }
+
+.shot {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  border: 1px solid var(--hair);
+  background: var(--panel);
+  margin: 20px 0 10px;
+}
+.caption { font-size: 12px; color: var(--sub); margin: 0 0 26px; }
+
+.article-list { display: grid; gap: 12px; margin: 28px 0 8px; }
+.article-card {
+  display: block;
+  padding: 20px 22px 18px;
+  background: var(--panel);
+  border: 1px solid var(--hair);
+  color: var(--ink);
+  text-decoration: none;
+}
+.article-card:hover { border-color: var(--green); }
+.article-card .tag {
+  font: 600 10px "SF Mono", "IBM Plex Mono", monospace;
+  letter-spacing: 0.12em;
+  color: var(--green);
+}
+.article-card b { display: block; font-size: 19px; line-height: 1.45; margin: 6px 0 4px; }
+.article-card span { display: block; font-size: 13px; color: var(--sub); }
+
+.table-wrap { overflow-x: auto; margin: 18px 0 10px; border-top: 2px solid var(--ink); }
+table { width: 100%; border-collapse: collapse; min-width: 520px; }
+th {
+  text-align: left;
+  font-size: 12px;
+  color: var(--sub);
+  font-weight: 600;
+  padding: 12px 8px;
+  border-bottom: 1px solid var(--hair);
+}
+th.num, td.num { text-align: right; }
+td {
+  padding: 13px 8px;
+  border-bottom: 1px solid var(--hair);
+  font-size: 15px;
+}
+td.salary { font-weight: 700; }
+td.money, td.year { font-family: "SF Mono", "IBM Plex Mono", monospace; }
+td.money { font-weight: 600; }
+td.year { color: var(--sub); font-size: 13px; }
+tr.hot td { background: var(--green-soft); }
+.badge {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 2px 5px;
+  background: var(--green);
+  color: var(--paper);
+  font-size: 10px;
+  font-weight: 700;
+  vertical-align: 2px;
+}
+
+.note {
+  padding: 16px 18px;
+  background: var(--panel);
+  border: 1px solid var(--hair);
+  font-size: 13px;
+  line-height: 1.7;
+  color: var(--sub);
+  margin: 20px 0;
+}
+.note b { color: var(--ink); }
+
+.cta {
+  margin: 40px 0 10px;
+  padding: 26px 24px;
+  background: var(--green);
+  color: var(--paper);
+}
+.cta h2 { color: var(--paper); margin: 0 0 8px; font-size: 22px; }
+.cta p { color: rgba(236, 237, 231, 0.82); font-size: 14px; margin: 0 0 16px; }
+.cta .btn {
+  background: var(--paper);
+  color: var(--green);
+  border-color: var(--paper);
+}
+.cta .btn:hover { background: #fff; }
+
+.disclosure {
+  margin: 30px 0 0;
+  padding-top: 14px;
+  border-top: 1px solid var(--hair);
+  font-size: 12px;
+  color: var(--sub);
+  line-height: 1.7;
+}
+
+.footer {
+  margin-top: 48px;
+  padding-top: 18px;
+  border-top: 1px solid var(--ink);
+  font-size: 12px;
+  color: var(--sub);
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.footer a { color: var(--sub); }
+.footer a:hover { color: var(--green); }
+
+.next {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin: 30px 0 0;
+}
+.next a {
+  font-size: 13px;
+  padding: 10px 14px;
+  border: 1px solid var(--hair);
+  text-decoration: none;
+  color: var(--ink);
+  background: var(--panel);
+}
+.next a:hover { border-color: var(--green); }
+
+@media (max-width: 600px) {
+  body { font-size: 16px; }
+  .wrap { padding: 20px 16px 48px; }
+  h1 { font-size: 34px; letter-spacing: -1.2px; }
+  h2 { font-size: 21px; }
+  .lede { font-size: 17px; }
+  .hero-number { font-size: 52px; letter-spacing: -2px; }
+  .nav { display: none; }
+  .topbar { padding-bottom: 14px; }
+  .article-card { padding: 16px 16px 14px; }
+}
